@@ -1,5 +1,15 @@
 [
   {
+    "title": "Dune: Part Three",
+    "year": "2026",
+    "tmdb": 1170608,
+    "imdb": "tt31378509",
+    "release_date": "2026-12-15",
+    "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+    "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+  },
+  {
     "title": "Primetime",
     "year": "2026",
     "tmdb": 1375441,
@@ -16,7 +26,7 @@
     "imdb": "tt33764258",
     "release_date": "2026-07-15",
     "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-    "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+    "backdrop_path": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point."
   },
   {
@@ -236,7 +246,7 @@
     "imdb": "tt1324999",
     "release_date": "2011-11-16",
     "poster_path": "/qs8LsHKYlVRmJbFUiSUhhRAygwj.jpg",
-    "backdrop_path": "/iPqoeXEfByDN399PQQ42IJHV2kN.jpg",
+    "backdrop_path": "/6Awt8LLvjnpcrBuxn6VQebwKyPS.jpg",
     "overview": "Bella Swan and Edward Cullen's honeymoon phase is abruptly disrupted by betrayals and unforeseen tragedies that endanger their world."
   },
   {
